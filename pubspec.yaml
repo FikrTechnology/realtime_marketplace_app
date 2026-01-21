@@ -1,0 +1,42 @@
+name: realtime_marketplace_app
+description: "Realtime Product Marketplace with Live Chat Support - Clean Architecture with BLoC"
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.0.0
+  equatable: ^2.0.7
+
+  # Dependency Injection
+  get_it: ^8.0.3
+  injectable: ^2.5.0
+
+  # Network
+  dio: ^5.8.0
+  web_socket_channel: ^3.0.2
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Stream Utilities
+  rxdart: ^0.28.0
+
+  # UUID for message IDs
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  injectable_generator: ^2.6.2
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
